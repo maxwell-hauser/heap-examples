@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heap-examples"
+version = "0.1.0"
+description = "Educational binary heap implementations (MinHeap and MaxHeap) with comprehensive examples"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Maxwell Hauser"}
+]
+requires-python = ">=3.9"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Education",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Education",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+keywords = ["heap", "data-structures", "min-heap", "max-heap", "priority-queue", "algorithms", "education"]
+
+[project.urls]
+Homepage = "https://www.ambersartisanalknits.com"
+Repository = "https://github.com/maxwell-hauser/heap-examples"
+
+[project.scripts]
+heap-demo = "heap_examples.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --tb=short"
